@@ -107,4 +107,5 @@ w0011-specialty-teahouse-menu/
 
 ## Design Direction
 
-Soft sage warm editorial: canvas `#fbfbfa`, accent `#4a6f47`, primary button `#252724`. Display headings use `'Fraunces', Georgia, 'Times New Roman', serif` and interface copy uses `'DM Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif`.
+Quiet tea ritual Japanese editorial: centered wordmark, enso ring hero, circular tea halos, vertical staggered catalog rhythm, hairline fact rows, centered article measure, and washi overlay panels. Bespoke stylesheet: `src/styles/site.css`.
+

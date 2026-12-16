@@ -1,0 +1,15 @@
+{
+  "schema": "verification-index/v1",
+  "project": "Leaf & Kettle Tea House",
+  "updated_at": "2026-12-16T10:13:53.462131Z",
+  "packages": [
+    {
+      "id": "task-002-specialty-teahouse-menu",
+      "path": "tasks/task-002-specialty-teahouse-menu",
+      "status": "verified",
+      "revision": 1,
+      "score": 100,
+      "seal": "1148d738791b8bb0654797389eb5241207de5586f7c98d7b46a4200324c30bfd"
+    }
+  ]
+}

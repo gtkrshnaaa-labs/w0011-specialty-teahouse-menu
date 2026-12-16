@@ -1,0 +1,10 @@
+{
+  "name": "w0011-specialty-teahouse-menu",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Design stock specialty tea house scaffold with tea menu, origin notes, brewing guide, journal, and visit page.",
+  "scripts": {
+    "serve": "python3 -m http.server 4320 --bind 127.0.0.1"
+  },
+  "author": "gtkrshnaaa"
+}

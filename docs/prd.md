@@ -3,7 +3,7 @@
 - Repository: `w0011-specialty-teahouse-menu`
 - Concept: Specialty tea house menu
 - Owner: gtkrshnaaa
-- Status: Scaffold template
+- Status: Implemented (v1)
 - Design direction: Soft sage warm editorial
 
 ## 1. Product Summary
@@ -69,3 +69,6 @@ Soft sage warm editorial theme: warm bone canvas, sage accents, Fraunces display
 
 ## 13. Scaffold Status
 This repository contains the PRD, themed shell, placeholder routes, Docker config, and lifecycle scripts. Tea data, content, interactions, and tests follow later.
+
+## 14. Implementation Status
+All PRD routes, data models, interactions, Three.js item renders, automated Playwright checks, and verification evidence are implemented in v1.

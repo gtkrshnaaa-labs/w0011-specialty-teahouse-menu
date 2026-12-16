@@ -4,7 +4,7 @@
     <base href="../" />
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Brewing | Leaf & Kettle</title>
+    <title>Brewing | Leaf &amp; Kettle</title>
     <meta name="description" content="Design stock specialty tea house scaffold with tea menu, origin notes, brewing guide, journal, and visit page." />
     <meta name="author" content="gtkrshnaaa" />
     <meta name="creator" content="gtkrshnaaa" />
@@ -17,9 +17,13 @@
     <link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400..700&family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&display=swap" rel="stylesheet" />
     <link rel="stylesheet" href="src/styles/tokens.css" />
     <link rel="stylesheet" href="src/styles/base.css" />
-    <link rel="stylesheet" href="src/styles/components.css" />
+    <link rel="stylesheet" href="src/styles/layout.css" />
+    <link rel="stylesheet" href="src/styles/catalog.css" />
+    <link rel="stylesheet" href="src/styles/detail.css" />
+    <link rel="stylesheet" href="src/styles/overlay.css" />
+    <link rel="stylesheet" href="src/styles/info.css" />
   </head>
-  <body data-page="brewing">
+  <body data-page="brewing" data-nav="brewing">
     <a href="#main-content" class="skip-link">Skip to content</a>
     <header id="site-header" class="site-header"></header>
 
@@ -27,48 +31,47 @@
       <section class="page-hero">
         <p class="eyebrow">Brew bar</p>
         <h1>Ratios and times for quiet cups.</h1>
-        <p class="lede">Brewing template for gongfu, western, cold brew, and whisked methods.</p>
+        <p class="lede">A few starting points for the methods we use at the bar. Adjust gently and taste as you go.</p>
       </section>
-
-      <section class="section" aria-labelledby="modules-title">
-        <div class="section-heading">
-          <div>
-            <p class="eyebrow">Template scaffold</p>
-            <h2 id="modules-title">Modules waiting for implementation.</h2>
-          </div>
+      <section class="section info-section" aria-label="Brewing">
+        <div class="info-block">
+          <h2>Gongfu style</h2>
+          <p>Small vessels, short infusions, and the same leaves reused several times.</p>
+          <ul class="info-list"><li>5 g leaf in a 120 ml gaiwan</li><li>Rinse once with hot water</li><li>First pour 10 to 20 seconds</li><li>Add 5 seconds for each later infusion</li></ul>
         </div>
-        <div class="scaffold-grid">
-          <article class="scaffold-card">
-            <span class="scaffold-card__index">01</span>
-            <h3>Method cards</h3>
-            <p>Placeholder module ready for implementation from docs/prd.md.</p>
-          </article>
-          <article class="scaffold-card">
-            <span class="scaffold-card__index">02</span>
-            <h3>Ratio table</h3>
-            <p>Placeholder module ready for implementation from docs/prd.md.</p>
-          </article>
-          <article class="scaffold-card">
-            <span class="scaffold-card__index">03</span>
-            <h3>Water notes</h3>
-            <p>Placeholder module ready for implementation from docs/prd.md.</p>
-          </article>
+        <div class="info-block">
+          <h2>Western pot</h2>
+          <p>A simple mug or small pot for a generous cup.</p>
+          <ul class="info-list"><li>3 g leaf per 200 ml water</li><li>Green and white at 75 to 80 C</li><li>Black and oolong at 90 to 95 C</li><li>Steep 1 to 3 minutes depending on the leaf</li></ul>
         </div>
-      </section>
-
-      <section class="section" aria-label="Scaffold note">
-        <div class="callout">
-          <p><strong>Scaffold template only.</strong> Product requirements live in <code>docs/prd.md</code>. Content, data, interactions, and tests are planned for later tasks.</p>
-          <a class="btn" href="index.html">Back to home</a>
+        <div class="info-block">
+          <h2>Cold brew</h2>
+          <p>A soft, sweet concentrate for warm afternoons.</p>
+          <ul class="info-list"><li>5 g leaf per 500 ml cold water</li><li>Steep in the fridge for 6 to 8 hours</li><li>Strain and keep cold</li><li>Drink within two days</li></ul>
         </div>
       </section>
     </main>
 
     <footer id="site-footer" class="site-footer"></footer>
+    <div id="item-modal" class="modal-backdrop" aria-hidden="true"></div>
+    <div id="tray-drawer" class="drawer-backdrop" aria-hidden="true"></div>
+    <div id="live-toast" class="live-toast" role="status" aria-live="polite" aria-atomic="true"></div>
 
     <script src="src/data/site.data.js" defer></script>
+    <script src="src/data/items.data.js" defer></script>
+    <script src="src/data/blog.data.js" defer></script>
+    <script src="src/state/store.js" defer></script>
+    <script src="src/lib/focus-trap.js" defer></script>
+    <script src="src/components/cards.js" defer></script>
     <script src="src/components/header.js" defer></script>
     <script src="src/components/footer.js" defer></script>
+    <script src="src/components/modal.js" defer></script>
+    <script src="src/components/drawer.js" defer></script>
+    <script src="src/pages/home.js" defer></script>
+    <script src="src/pages/catalog.js" defer></script>
+    <script src="src/pages/detail.js" defer></script>
+    <script src="src/pages/journal.js" defer></script>
+    <script src="src/pages/info.js" defer></script>
     <script src="src/main.js" defer></script>
   </body>
 </html>

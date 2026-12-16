@@ -4,7 +4,7 @@
     <base href="../" />
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Visit | Leaf & Kettle</title>
+    <title>Visit | Leaf &amp; Kettle</title>
     <meta name="description" content="Design stock specialty tea house scaffold with tea menu, origin notes, brewing guide, journal, and visit page." />
     <meta name="author" content="gtkrshnaaa" />
     <meta name="creator" content="gtkrshnaaa" />
@@ -17,9 +17,13 @@
     <link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400..700&family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&display=swap" rel="stylesheet" />
     <link rel="stylesheet" href="src/styles/tokens.css" />
     <link rel="stylesheet" href="src/styles/base.css" />
-    <link rel="stylesheet" href="src/styles/components.css" />
+    <link rel="stylesheet" href="src/styles/layout.css" />
+    <link rel="stylesheet" href="src/styles/catalog.css" />
+    <link rel="stylesheet" href="src/styles/detail.css" />
+    <link rel="stylesheet" href="src/styles/overlay.css" />
+    <link rel="stylesheet" href="src/styles/info.css" />
   </head>
-  <body data-page="visit">
+  <body data-page="visit" data-nav="visit">
     <a href="#main-content" class="skip-link">Skip to content</a>
     <header id="site-header" class="site-header"></header>
 
@@ -27,48 +31,47 @@
       <section class="page-hero">
         <p class="eyebrow">Come sit</p>
         <h1>Hours, counter notes, and tasting flights.</h1>
-        <p class="lede">Visit scaffold with hours, address, tasting bar notes, and neighborhood details.</p>
+        <p class="lede">Leaf &amp; Kettle is on the corner of Leaf Lane and Kettle Street, with a long counter and a few small tables by the window.</p>
       </section>
-
-      <section class="section" aria-labelledby="modules-title">
-        <div class="section-heading">
-          <div>
-            <p class="eyebrow">Template scaffold</p>
-            <h2 id="modules-title">Modules waiting for implementation.</h2>
-          </div>
+      <section class="section info-section" aria-label="Visit">
+        <div class="info-block">
+          <h2>Hours</h2>
+          <p>Wednesday to Monday 10:00 to 19:00. Closed Tuesdays for resting the bar and receiving tea.</p>
+          <ul class="info-list"><li>Tasting flights served until 18:15</li><li>Tea tins and loose leaf available to take home</li><li>No bookings needed for small groups</li></ul>
         </div>
-        <div class="scaffold-grid">
-          <article class="scaffold-card">
-            <span class="scaffold-card__index">01</span>
-            <h3>Hours panel</h3>
-            <p>Placeholder module ready for implementation from docs/prd.md.</p>
-          </article>
-          <article class="scaffold-card">
-            <span class="scaffold-card__index">02</span>
-            <h3>Address block</h3>
-            <p>Placeholder module ready for implementation from docs/prd.md.</p>
-          </article>
-          <article class="scaffold-card">
-            <span class="scaffold-card__index">03</span>
-            <h3>Tasting bar notes</h3>
-            <p>Placeholder module ready for implementation from docs/prd.md.</p>
-          </article>
+        <div class="info-block">
+          <h2>Find us</h2>
+          <p>1 Kettle Street, on the corner opposite the small square. Step-free entry and a wide counter with space for wheelchairs.</p>
+          <ul class="info-list"><li>6 minutes from Central Market</li><li>Bus 12 stops at Leaf Lane</li><li>Bicycle rack outside the corner window</li></ul>
         </div>
-      </section>
-
-      <section class="section" aria-label="Scaffold note">
-        <div class="callout">
-          <p><strong>Scaffold template only.</strong> Product requirements live in <code>docs/prd.md</code>. Content, data, interactions, and tests are planned for later tasks.</p>
-          <a class="btn" href="index.html">Back to home</a>
+        <div class="info-block">
+          <h2>At the bar</h2>
+          <p>Tell us what you usually drink and we will suggest two or three teas to compare. Flights take about twenty minutes and come with a glass of water and a small card for each tea.</p>
+          <ul class="info-list"><li>Cash and card accepted</li><li>Dogs welcome on the outside benches</li><li>Quiet hour Friday 10:00 to 11:00</li></ul>
         </div>
       </section>
     </main>
 
     <footer id="site-footer" class="site-footer"></footer>
+    <div id="item-modal" class="modal-backdrop" aria-hidden="true"></div>
+    <div id="tray-drawer" class="drawer-backdrop" aria-hidden="true"></div>
+    <div id="live-toast" class="live-toast" role="status" aria-live="polite" aria-atomic="true"></div>
 
     <script src="src/data/site.data.js" defer></script>
+    <script src="src/data/items.data.js" defer></script>
+    <script src="src/data/blog.data.js" defer></script>
+    <script src="src/state/store.js" defer></script>
+    <script src="src/lib/focus-trap.js" defer></script>
+    <script src="src/components/cards.js" defer></script>
     <script src="src/components/header.js" defer></script>
     <script src="src/components/footer.js" defer></script>
+    <script src="src/components/modal.js" defer></script>
+    <script src="src/components/drawer.js" defer></script>
+    <script src="src/pages/home.js" defer></script>
+    <script src="src/pages/catalog.js" defer></script>
+    <script src="src/pages/detail.js" defer></script>
+    <script src="src/pages/journal.js" defer></script>
+    <script src="src/pages/info.js" defer></script>
     <script src="src/main.js" defer></script>
   </body>
 </html>

@@ -334,3 +334,7 @@ code { padding: 2px 6px; background: var(--linen); font-size: 0.84em; }
   html { scroll-behavior: auto; }
   *, *::before, *::after { transition: none !important; animation: none !important; }
 }
+/* layout fixes: centered masthead and tray alignment */
+.site-header__inner { grid-template-columns: 1fr auto 1fr; grid-template-areas: ". brand actions"; align-items: center; }
+.brand { grid-area: brand; justify-self: center; }
+.header-actions { grid-area: actions; justify-self: end; position: static; top: auto; right: auto; }

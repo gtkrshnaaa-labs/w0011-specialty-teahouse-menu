@@ -2,11 +2,11 @@
 
 - Status: **VERIFIED**
 - Package score: **100/100**
-- Revision: 2
-- Generated: 2026-12-16T11:46:59.684545Z
+- Revision: 3
+- Generated: 2026-12-17T00:51:38.191046Z
 - Project: Leaf & Kettle Tea House
 - Target: http://127.0.0.1:4320/
-- Git commit: `bb5e3d1a1788bae2ca8b3d7a0d6483e8986b7373`
+- Git commit: `4d0ad17f3022bac2f0158c918aaccfc24ee0730f`
 - Audit scope: task `task-002`
 - Browser: chromium at 1440x900 and 390x844
 - Vision review: automated capture plus AI contact-sheet inspection
@@ -66,29 +66,29 @@ Complete Specialty tea house menu site for Leaf & Kettle Tea House, covering all
 
 | State | Page | Feature | Required | Status | Score | Goal | Intent | Evidence |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| home-desktop | `/` | home | yes | passed | 100/100 | PASS | PASS | [home-desktop](screenshots/run-002/01-home-desktop.jpg) |
-| home-mobile | `/` | home | yes | passed | 100/100 | PASS | PASS | [home-mobile](screenshots/run-002/02-home-mobile.jpg) |
-| catalog-desktop | `/pages/menu.html` | catalog | yes | passed | 100/100 | PASS | PASS | [catalog-desktop](screenshots/run-002/03-catalog-desktop.jpg) |
-| catalog-mobile | `/pages/menu.html` | catalog | yes | passed | 100/100 | PASS | PASS | [catalog-mobile](screenshots/run-002/04-catalog-mobile.jpg) |
-| catalog-search-results | `/pages/menu.html` | search | yes | passed | 100/100 | PASS | PASS | [catalog-search-results](screenshots/run-002/05-catalog-search-results.jpg) |
-| catalog-filter | `/pages/menu.html` | filter | yes | passed | 100/100 | PASS | PASS | [catalog-filter](screenshots/run-002/06-catalog-filter.jpg) |
-| catalog-empty-state | `/pages/menu.html` | search | yes | passed | 100/100 | PASS | PASS | [catalog-empty-state](screenshots/run-002/07-catalog-empty-state.jpg) |
-| catalog-quick-look-modal | `/pages/menu.html` | quick look dialog | yes | passed | 100/100 | PASS | PASS | [catalog-quick-look-modal](screenshots/run-002/08-catalog-quick-look-modal.jpg) |
-| tray-empty-desktop | `/pages/menu.html` | tray drawer | yes | passed | 100/100 | PASS | PASS | [tray-empty-desktop](screenshots/run-002/09-tray-empty-desktop.jpg) |
-| tray-filled-desktop | `/pages/menu.html` | tray drawer | yes | passed | 100/100 | PASS | PASS | [tray-filled-desktop](screenshots/run-002/10-tray-filled-desktop.jpg) |
-| catalog-favorites | `/pages/menu.html` | favorites | yes | passed | 100/100 | PASS | PASS | [catalog-favorites](screenshots/run-002/11-catalog-favorites.jpg) |
-| detail-desktop | `/pages/menu/hojicha-roast.html` | item detail | yes | passed | 100/100 | PASS | PASS | [detail-desktop](screenshots/run-002/12-detail-desktop.jpg) |
-| detail-mobile | `/pages/menu/hojicha-roast.html` | item detail | yes | passed | 100/100 | PASS | PASS | [detail-mobile](screenshots/run-002/13-detail-mobile.jpg) |
-| journal-index | `/pages/journal.html` | journal index | yes | passed | 100/100 | PASS | PASS | [journal-index](screenshots/run-002/14-journal-index.jpg) |
-| journal-post | `/pages/journal/why-we-roast-hojicha.html` | journal article | yes | passed | 100/100 | PASS | PASS | [journal-post](screenshots/run-002/15-journal-post.jpg) |
-| brewing-desktop | `/pages/brewing.html` | brewing | yes | passed | 100/100 | PASS | PASS | [brewing-desktop](screenshots/run-002/16-brewing-desktop.jpg) |
-| visit-desktop | `/pages/visit.html` | visit | yes | passed | 100/100 | PASS | PASS | [visit-desktop](screenshots/run-002/17-visit-desktop.jpg) |
+| home-desktop | `/` | home | yes | passed | 100/100 | PASS | PASS | [home-desktop](screenshots/run-003/01-home-desktop.jpg) |
+| home-mobile | `/` | home | yes | passed | 100/100 | PASS | PASS | [home-mobile](screenshots/run-003/02-home-mobile.jpg) |
+| catalog-desktop | `/pages/menu.html` | catalog | yes | passed | 100/100 | PASS | PASS | [catalog-desktop](screenshots/run-003/03-catalog-desktop.jpg) |
+| catalog-mobile | `/pages/menu.html` | catalog | yes | passed | 100/100 | PASS | PASS | [catalog-mobile](screenshots/run-003/04-catalog-mobile.jpg) |
+| catalog-search-results | `/pages/menu.html` | search | yes | passed | 100/100 | PASS | PASS | [catalog-search-results](screenshots/run-003/05-catalog-search-results.jpg) |
+| catalog-filter | `/pages/menu.html` | filter | yes | passed | 100/100 | PASS | PASS | [catalog-filter](screenshots/run-003/06-catalog-filter.jpg) |
+| catalog-empty-state | `/pages/menu.html` | search | yes | passed | 100/100 | PASS | PASS | [catalog-empty-state](screenshots/run-003/07-catalog-empty-state.jpg) |
+| catalog-quick-look-modal | `/pages/menu.html` | quick look dialog | yes | passed | 100/100 | PASS | PASS | [catalog-quick-look-modal](screenshots/run-003/08-catalog-quick-look-modal.jpg) |
+| tray-empty-desktop | `/pages/menu.html` | tray drawer | yes | passed | 100/100 | PASS | PASS | [tray-empty-desktop](screenshots/run-003/09-tray-empty-desktop.jpg) |
+| tray-filled-desktop | `/pages/menu.html` | tray drawer | yes | passed | 100/100 | PASS | PASS | [tray-filled-desktop](screenshots/run-003/10-tray-filled-desktop.jpg) |
+| catalog-favorites | `/pages/menu.html` | favorites | yes | passed | 100/100 | PASS | PASS | [catalog-favorites](screenshots/run-003/11-catalog-favorites.jpg) |
+| detail-desktop | `/pages/menu/hojicha-roast.html` | item detail | yes | passed | 100/100 | PASS | PASS | [detail-desktop](screenshots/run-003/12-detail-desktop.jpg) |
+| detail-mobile | `/pages/menu/hojicha-roast.html` | item detail | yes | passed | 100/100 | PASS | PASS | [detail-mobile](screenshots/run-003/13-detail-mobile.jpg) |
+| journal-index | `/pages/journal.html` | journal index | yes | passed | 100/100 | PASS | PASS | [journal-index](screenshots/run-003/14-journal-index.jpg) |
+| journal-post | `/pages/journal/why-we-roast-hojicha.html` | journal article | yes | passed | 100/100 | PASS | PASS | [journal-post](screenshots/run-003/15-journal-post.jpg) |
+| brewing-desktop | `/pages/brewing.html` | brewing | yes | passed | 100/100 | PASS | PASS | [brewing-desktop](screenshots/run-003/16-brewing-desktop.jpg) |
+| visit-desktop | `/pages/visit.html` | visit | yes | passed | 100/100 | PASS | PASS | [visit-desktop](screenshots/run-003/17-visit-desktop.jpg) |
 
 ## Screenshot Evidence
 
 ### home-desktop
 
-![home-desktop](screenshots/run-002/01-home-desktop.jpg)
+![home-desktop](screenshots/run-003/01-home-desktop.jpg)
 
 - Page: `/`
 - Feature: home
@@ -100,13 +100,13 @@ Complete Specialty tea house menu site for Leaf & Kettle Tea House, covering all
 - Matches intent: YES
 - Score: 100/100
 - Review verdict: pass
-- Screenshot path: `screenshots/run-002/01-home-desktop.jpg`
-- Revision captured: 2
+- Screenshot path: `screenshots/run-003/01-home-desktop.jpg`
+- Revision captured: 3
 - Issues: none
 
 ### home-mobile
 
-![home-mobile](screenshots/run-002/02-home-mobile.jpg)
+![home-mobile](screenshots/run-003/02-home-mobile.jpg)
 
 - Page: `/`
 - Feature: home
@@ -118,13 +118,13 @@ Complete Specialty tea house menu site for Leaf & Kettle Tea House, covering all
 - Matches intent: YES
 - Score: 100/100
 - Review verdict: pass
-- Screenshot path: `screenshots/run-002/02-home-mobile.jpg`
-- Revision captured: 2
+- Screenshot path: `screenshots/run-003/02-home-mobile.jpg`
+- Revision captured: 3
 - Issues: none
 
 ### catalog-desktop
 
-![catalog-desktop](screenshots/run-002/03-catalog-desktop.jpg)
+![catalog-desktop](screenshots/run-003/03-catalog-desktop.jpg)
 
 - Page: `/pages/menu.html`
 - Feature: catalog
@@ -136,13 +136,13 @@ Complete Specialty tea house menu site for Leaf & Kettle Tea House, covering all
 - Matches intent: YES
 - Score: 100/100
 - Review verdict: pass
-- Screenshot path: `screenshots/run-002/03-catalog-desktop.jpg`
-- Revision captured: 2
+- Screenshot path: `screenshots/run-003/03-catalog-desktop.jpg`
+- Revision captured: 3
 - Issues: none
 
 ### catalog-mobile
 
-![catalog-mobile](screenshots/run-002/04-catalog-mobile.jpg)
+![catalog-mobile](screenshots/run-003/04-catalog-mobile.jpg)
 
 - Page: `/pages/menu.html`
 - Feature: catalog
@@ -154,13 +154,13 @@ Complete Specialty tea house menu site for Leaf & Kettle Tea House, covering all
 - Matches intent: YES
 - Score: 100/100
 - Review verdict: pass
-- Screenshot path: `screenshots/run-002/04-catalog-mobile.jpg`
-- Revision captured: 2
+- Screenshot path: `screenshots/run-003/04-catalog-mobile.jpg`
+- Revision captured: 3
 - Issues: none
 
 ### catalog-search-results
 
-![catalog-search-results](screenshots/run-002/05-catalog-search-results.jpg)
+![catalog-search-results](screenshots/run-003/05-catalog-search-results.jpg)
 
 - Page: `/pages/menu.html`
 - Feature: search
@@ -172,13 +172,13 @@ Complete Specialty tea house menu site for Leaf & Kettle Tea House, covering all
 - Matches intent: YES
 - Score: 100/100
 - Review verdict: pass
-- Screenshot path: `screenshots/run-002/05-catalog-search-results.jpg`
-- Revision captured: 2
+- Screenshot path: `screenshots/run-003/05-catalog-search-results.jpg`
+- Revision captured: 3
 - Issues: none
 
 ### catalog-filter
 
-![catalog-filter](screenshots/run-002/06-catalog-filter.jpg)
+![catalog-filter](screenshots/run-003/06-catalog-filter.jpg)
 
 - Page: `/pages/menu.html`
 - Feature: filter
@@ -190,13 +190,13 @@ Complete Specialty tea house menu site for Leaf & Kettle Tea House, covering all
 - Matches intent: YES
 - Score: 100/100
 - Review verdict: pass
-- Screenshot path: `screenshots/run-002/06-catalog-filter.jpg`
-- Revision captured: 2
+- Screenshot path: `screenshots/run-003/06-catalog-filter.jpg`
+- Revision captured: 3
 - Issues: none
 
 ### catalog-empty-state
 
-![catalog-empty-state](screenshots/run-002/07-catalog-empty-state.jpg)
+![catalog-empty-state](screenshots/run-003/07-catalog-empty-state.jpg)
 
 - Page: `/pages/menu.html`
 - Feature: search
@@ -208,13 +208,13 @@ Complete Specialty tea house menu site for Leaf & Kettle Tea House, covering all
 - Matches intent: YES
 - Score: 100/100
 - Review verdict: pass
-- Screenshot path: `screenshots/run-002/07-catalog-empty-state.jpg`
-- Revision captured: 2
+- Screenshot path: `screenshots/run-003/07-catalog-empty-state.jpg`
+- Revision captured: 3
 - Issues: none
 
 ### catalog-quick-look-modal
 
-![catalog-quick-look-modal](screenshots/run-002/08-catalog-quick-look-modal.jpg)
+![catalog-quick-look-modal](screenshots/run-003/08-catalog-quick-look-modal.jpg)
 
 - Page: `/pages/menu.html`
 - Feature: quick look dialog
@@ -226,13 +226,13 @@ Complete Specialty tea house menu site for Leaf & Kettle Tea House, covering all
 - Matches intent: YES
 - Score: 100/100
 - Review verdict: pass
-- Screenshot path: `screenshots/run-002/08-catalog-quick-look-modal.jpg`
-- Revision captured: 2
+- Screenshot path: `screenshots/run-003/08-catalog-quick-look-modal.jpg`
+- Revision captured: 3
 - Issues: none
 
 ### tray-empty-desktop
 
-![tray-empty-desktop](screenshots/run-002/09-tray-empty-desktop.jpg)
+![tray-empty-desktop](screenshots/run-003/09-tray-empty-desktop.jpg)
 
 - Page: `/pages/menu.html`
 - Feature: tray drawer
@@ -244,13 +244,13 @@ Complete Specialty tea house menu site for Leaf & Kettle Tea House, covering all
 - Matches intent: YES
 - Score: 100/100
 - Review verdict: pass
-- Screenshot path: `screenshots/run-002/09-tray-empty-desktop.jpg`
-- Revision captured: 2
+- Screenshot path: `screenshots/run-003/09-tray-empty-desktop.jpg`
+- Revision captured: 3
 - Issues: none
 
 ### tray-filled-desktop
 
-![tray-filled-desktop](screenshots/run-002/10-tray-filled-desktop.jpg)
+![tray-filled-desktop](screenshots/run-003/10-tray-filled-desktop.jpg)
 
 - Page: `/pages/menu.html`
 - Feature: tray drawer
@@ -262,13 +262,13 @@ Complete Specialty tea house menu site for Leaf & Kettle Tea House, covering all
 - Matches intent: YES
 - Score: 100/100
 - Review verdict: pass
-- Screenshot path: `screenshots/run-002/10-tray-filled-desktop.jpg`
-- Revision captured: 2
+- Screenshot path: `screenshots/run-003/10-tray-filled-desktop.jpg`
+- Revision captured: 3
 - Issues: none
 
 ### catalog-favorites
 
-![catalog-favorites](screenshots/run-002/11-catalog-favorites.jpg)
+![catalog-favorites](screenshots/run-003/11-catalog-favorites.jpg)
 
 - Page: `/pages/menu.html`
 - Feature: favorites
@@ -280,13 +280,13 @@ Complete Specialty tea house menu site for Leaf & Kettle Tea House, covering all
 - Matches intent: YES
 - Score: 100/100
 - Review verdict: pass
-- Screenshot path: `screenshots/run-002/11-catalog-favorites.jpg`
-- Revision captured: 2
+- Screenshot path: `screenshots/run-003/11-catalog-favorites.jpg`
+- Revision captured: 3
 - Issues: none
 
 ### detail-desktop
 
-![detail-desktop](screenshots/run-002/12-detail-desktop.jpg)
+![detail-desktop](screenshots/run-003/12-detail-desktop.jpg)
 
 - Page: `/pages/menu/hojicha-roast.html`
 - Feature: item detail
@@ -298,13 +298,13 @@ Complete Specialty tea house menu site for Leaf & Kettle Tea House, covering all
 - Matches intent: YES
 - Score: 100/100
 - Review verdict: pass
-- Screenshot path: `screenshots/run-002/12-detail-desktop.jpg`
-- Revision captured: 2
+- Screenshot path: `screenshots/run-003/12-detail-desktop.jpg`
+- Revision captured: 3
 - Issues: none
 
 ### detail-mobile
 
-![detail-mobile](screenshots/run-002/13-detail-mobile.jpg)
+![detail-mobile](screenshots/run-003/13-detail-mobile.jpg)
 
 - Page: `/pages/menu/hojicha-roast.html`
 - Feature: item detail
@@ -316,13 +316,13 @@ Complete Specialty tea house menu site for Leaf & Kettle Tea House, covering all
 - Matches intent: YES
 - Score: 100/100
 - Review verdict: pass
-- Screenshot path: `screenshots/run-002/13-detail-mobile.jpg`
-- Revision captured: 2
+- Screenshot path: `screenshots/run-003/13-detail-mobile.jpg`
+- Revision captured: 3
 - Issues: none
 
 ### journal-index
 
-![journal-index](screenshots/run-002/14-journal-index.jpg)
+![journal-index](screenshots/run-003/14-journal-index.jpg)
 
 - Page: `/pages/journal.html`
 - Feature: journal index
@@ -334,13 +334,13 @@ Complete Specialty tea house menu site for Leaf & Kettle Tea House, covering all
 - Matches intent: YES
 - Score: 100/100
 - Review verdict: pass
-- Screenshot path: `screenshots/run-002/14-journal-index.jpg`
-- Revision captured: 2
+- Screenshot path: `screenshots/run-003/14-journal-index.jpg`
+- Revision captured: 3
 - Issues: none
 
 ### journal-post
 
-![journal-post](screenshots/run-002/15-journal-post.jpg)
+![journal-post](screenshots/run-003/15-journal-post.jpg)
 
 - Page: `/pages/journal/why-we-roast-hojicha.html`
 - Feature: journal article
@@ -352,13 +352,13 @@ Complete Specialty tea house menu site for Leaf & Kettle Tea House, covering all
 - Matches intent: YES
 - Score: 100/100
 - Review verdict: pass
-- Screenshot path: `screenshots/run-002/15-journal-post.jpg`
-- Revision captured: 2
+- Screenshot path: `screenshots/run-003/15-journal-post.jpg`
+- Revision captured: 3
 - Issues: none
 
 ### brewing-desktop
 
-![brewing-desktop](screenshots/run-002/16-brewing-desktop.jpg)
+![brewing-desktop](screenshots/run-003/16-brewing-desktop.jpg)
 
 - Page: `/pages/brewing.html`
 - Feature: brewing
@@ -370,13 +370,13 @@ Complete Specialty tea house menu site for Leaf & Kettle Tea House, covering all
 - Matches intent: YES
 - Score: 100/100
 - Review verdict: pass
-- Screenshot path: `screenshots/run-002/16-brewing-desktop.jpg`
-- Revision captured: 2
+- Screenshot path: `screenshots/run-003/16-brewing-desktop.jpg`
+- Revision captured: 3
 - Issues: none
 
 ### visit-desktop
 
-![visit-desktop](screenshots/run-002/17-visit-desktop.jpg)
+![visit-desktop](screenshots/run-003/17-visit-desktop.jpg)
 
 - Page: `/pages/visit.html`
 - Feature: visit
@@ -388,15 +388,17 @@ Complete Specialty tea house menu site for Leaf & Kettle Tea House, covering all
 - Matches intent: YES
 - Score: 100/100
 - Review verdict: pass
-- Screenshot path: `screenshots/run-002/17-visit-desktop.jpg`
-- Revision captured: 2
+- Screenshot path: `screenshots/run-003/17-visit-desktop.jpg`
+- Revision captured: 3
 - Issues: none
 
 
 ## Findings and Fixes
 
 - Revision 1 passed the initial implementation audit at 100/100.
-- Revision 2 replaces the shared design-stock template with a bespoke visual system for this repository and recaptures every required state with zero blocking findings.
+- Revision 2 replaced the shared design-stock template with a bespoke visual system for this repository and recaptured every required state with zero blocking findings.
+- Revision 3 fixes reported layout defects and recaptures every required state with zero blocking findings.
+- Masthead grid now centers the brand and keeps the tray button inside the header row, clear of the navigation divider.
 
 ## Blocked and Untested Items
 
@@ -411,15 +413,17 @@ Complete Specialty tea house menu site for Leaf & Kettle Tea House, covering all
 
 ## Existing Evidence Audit
 
-- Revision 1 was verified at 100/100 as the implementation baseline.
-- Revision 2 audits the bespoke redesign, preserving revision 1 screenshots under `screenshots/run-001` and sealing fresh evidence under `screenshots/run-002`.
+- Revision 1 was verified at 100/100 under `screenshots/run-001` and is preserved.
+- Revision 2 was verified at 100/100 under `screenshots/run-002` and is preserved.
+- Revision 3 seals fresh evidence under `screenshots/run-003` at 100/100.
 
 ## Revision History
 
 | Revision | Status | Score | Run | Screenshots | Generated |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| 1 | verified | 100/100 | run-001 | 17 | baseline |
+| 1 | verified | 100/100 | run-001 | 17 | 2026-12-16T10:13:50.287298Z |
 | 2 | verified | 100/100 | run-002 | 17 | 2026-12-16T11:46:59.684545Z |
+| 3 | verified | 100/100 | run-003 | 17 | 2026-12-17T00:51:38.191046Z |
 
 ## Verification Seal
 

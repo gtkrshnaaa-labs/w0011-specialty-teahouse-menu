@@ -26,16 +26,16 @@
     "title": "Leaf & Kettle Tea House complete site from PRD",
     "summary": "Design stock specialty tea house scaffold with tea menu, origin notes, brewing guide, journal, and visit page.",
     "status": "verified",
-    "revision": 2,
-    "created_at": "2026-12-16T11:46:59.684545Z",
-    "sealed_at": "2026-12-16T11:46:59.684545Z"
+    "revision": 3,
+    "created_at": "2026-12-17T00:51:38.191046Z",
+    "sealed_at": "2026-12-17T00:51:38.191046Z"
   },
   "project": {
     "name": "Leaf & Kettle Tea House",
     "path": "w0011-specialty-teahouse-menu",
     "branch": "devv",
-    "commit": "bb5e3d1a1788bae2ca8b3d7a0d6483e8986b7373",
-    "task_file": "tasks/003-unique-original-redesign.md"
+    "commit": "4d0ad17f3022bac2f0158c918aaccfc24ee0730f",
+    "task_file": "tasks/004-fix-reported-layout-bugs.md"
   },
   "environment": {
     "delivery": "Static site plus Docker nginx bundle",
@@ -76,7 +76,7 @@
     {
       "id": "home-desktop",
       "file": "01-home-desktop.jpg",
-      "relativePath": "screenshots/run-002/01-home-desktop.jpg",
+      "relativePath": "screenshots/run-003/01-home-desktop.jpg",
       "state": "desktop",
       "page": "/",
       "feature": "home",
@@ -90,13 +90,13 @@
       "reviewVerdict": "pass",
       "issues": [],
       "recommendations": [],
-      "sha256": "31cafe3066f206bb9856b666f3ce8c8f783b4396142d31b198fb5d800617c9e1",
-      "bytes": 277449
+      "sha256": "2fe98697caf00d7927acaff037b421d0bb27f5782b5bc6e977ca1d2c03e9020a",
+      "bytes": 276170
     },
     {
       "id": "home-mobile",
       "file": "02-home-mobile.jpg",
-      "relativePath": "screenshots/run-002/02-home-mobile.jpg",
+      "relativePath": "screenshots/run-003/02-home-mobile.jpg",
       "state": "mobile",
       "page": "/",
       "feature": "home",
@@ -110,13 +110,13 @@
       "reviewVerdict": "pass",
       "issues": [],
       "recommendations": [],
-      "sha256": "410b9773f52c1a495290d420c9b0382eae7ed243d107d8464fb28994eaf185c6",
-      "bytes": 197655
+      "sha256": "d58141eec55c2d817e5e5d8aa62bae0826cc64d2f2fe77da87ed20f0bc8ed8bc",
+      "bytes": 193835
     },
     {
       "id": "catalog-desktop",
       "file": "03-catalog-desktop.jpg",
-      "relativePath": "screenshots/run-002/03-catalog-desktop.jpg",
+      "relativePath": "screenshots/run-003/03-catalog-desktop.jpg",
       "state": "desktop",
       "page": "/pages/menu.html",
       "feature": "catalog",
@@ -130,13 +130,13 @@
       "reviewVerdict": "pass",
       "issues": [],
       "recommendations": [],
-      "sha256": "a7cd571bcd5c08c5165069a47bc9bdb267e84d6cd61a5cfc0acb7787ed215172",
-      "bytes": 188937
+      "sha256": "f150ad09764ffb810c006a43bd2d84d621e944b3506e285ef7e80085d0f4576b",
+      "bytes": 197885
     },
     {
       "id": "catalog-mobile",
       "file": "04-catalog-mobile.jpg",
-      "relativePath": "screenshots/run-002/04-catalog-mobile.jpg",
+      "relativePath": "screenshots/run-003/04-catalog-mobile.jpg",
       "state": "mobile",
       "page": "/pages/menu.html",
       "feature": "catalog",
@@ -150,13 +150,13 @@
       "reviewVerdict": "pass",
       "issues": [],
       "recommendations": [],
-      "sha256": "111f86c93d42e13c740b9227d5db26630236124a80e5d7cfb6d9ecf5136615bb",
-      "bytes": 146734
+      "sha256": "c3bebcb97293eadb0765ee88d1ac89314710514487a6ce241d032f2d2e3a1f62",
+      "bytes": 151113
     },
     {
       "id": "catalog-search-results",
       "file": "05-catalog-search-results.jpg",
-      "relativePath": "screenshots/run-002/05-catalog-search-results.jpg",
+      "relativePath": "screenshots/run-003/05-catalog-search-results.jpg",
       "state": "search results",
       "page": "/pages/menu.html",
       "feature": "search",
@@ -170,13 +170,13 @@
       "reviewVerdict": "pass",
       "issues": [],
       "recommendations": [],
-      "sha256": "a80b3b1557c59b328448af942585a7384b33dc31785daa0026a6198488e24ad7",
-      "bytes": 86586
+      "sha256": "770283da1eb7b8b190cc062fb261af8ce1410670642d944861c761dd66a4b47b",
+      "bytes": 86771
     },
     {
       "id": "catalog-filter",
       "file": "06-catalog-filter.jpg",
-      "relativePath": "screenshots/run-002/06-catalog-filter.jpg",
+      "relativePath": "screenshots/run-003/06-catalog-filter.jpg",
       "state": "filter applied",
       "page": "/pages/menu.html",
       "feature": "filter",
@@ -190,13 +190,13 @@
       "reviewVerdict": "pass",
       "issues": [],
       "recommendations": [],
-      "sha256": "34322cde7799ea7abc953179a57700412c8e2804cdd05a344170d0eb2f4e84cf",
-      "bytes": 87220
+      "sha256": "3f3f2cdf6ff4342c37db3c4b8efe02186caa2d9838a50b70e98e663247203987",
+      "bytes": 87290
     },
     {
       "id": "catalog-empty-state",
       "file": "07-catalog-empty-state.jpg",
-      "relativePath": "screenshots/run-002/07-catalog-empty-state.jpg",
+      "relativePath": "screenshots/run-003/07-catalog-empty-state.jpg",
       "state": "empty state",
       "page": "/pages/menu.html",
       "feature": "search",
@@ -210,13 +210,13 @@
       "reviewVerdict": "pass",
       "issues": [],
       "recommendations": [],
-      "sha256": "25ea474b4b2b8de074ba4a4e984833acf03b54e134a6617482c89b8d4a319332",
-      "bytes": 78258
+      "sha256": "67adbecfd0711333e06a155bd1a3b8fca2b6951972456cee078354353c0d55be",
+      "bytes": 78358
     },
     {
       "id": "catalog-quick-look-modal",
       "file": "08-catalog-quick-look-modal.jpg",
-      "relativePath": "screenshots/run-002/08-catalog-quick-look-modal.jpg",
+      "relativePath": "screenshots/run-003/08-catalog-quick-look-modal.jpg",
       "state": "modal open",
       "page": "/pages/menu.html",
       "feature": "quick look dialog",
@@ -230,13 +230,13 @@
       "reviewVerdict": "pass",
       "issues": [],
       "recommendations": [],
-      "sha256": "cb81e4fbe33fc8764d03beb9f0db2c25127c74ecbb28c8a47bf8d52feb8629d9",
-      "bytes": 47310
+      "sha256": "9ded372c8d8ae3a48a60a783ff4e14f99a8c59daaebc63c3be6d1faca4f041a4",
+      "bytes": 47326
     },
     {
       "id": "tray-empty-desktop",
       "file": "09-tray-empty-desktop.jpg",
-      "relativePath": "screenshots/run-002/09-tray-empty-desktop.jpg",
+      "relativePath": "screenshots/run-003/09-tray-empty-desktop.jpg",
       "state": "empty drawer",
       "page": "/pages/menu.html",
       "feature": "tray drawer",
@@ -250,13 +250,13 @@
       "reviewVerdict": "pass",
       "issues": [],
       "recommendations": [],
-      "sha256": "a567aad67e70e08282aff1247a4e1938989582982ee67eb2f309f3099030245a",
-      "bytes": 41681
+      "sha256": "b71a6adfd464d9a431c84dcb398719334353929b28ebb58a0813540fb6af0968",
+      "bytes": 41714
     },
     {
       "id": "tray-filled-desktop",
       "file": "10-tray-filled-desktop.jpg",
-      "relativePath": "screenshots/run-002/10-tray-filled-desktop.jpg",
+      "relativePath": "screenshots/run-003/10-tray-filled-desktop.jpg",
       "state": "filled drawer",
       "page": "/pages/menu.html",
       "feature": "tray drawer",
@@ -270,13 +270,13 @@
       "reviewVerdict": "pass",
       "issues": [],
       "recommendations": [],
-      "sha256": "b71b4c6d9b55eef5b7ffa0ac16e24f50bb2c51c5047f80ee800349c0d50a5f01",
-      "bytes": 39681
+      "sha256": "5f8a2a165cd35714600ad5e8bbe873c4e23cee07654391412d955388890e7116",
+      "bytes": 39689
     },
     {
       "id": "catalog-favorites",
       "file": "11-catalog-favorites.jpg",
-      "relativePath": "screenshots/run-002/11-catalog-favorites.jpg",
+      "relativePath": "screenshots/run-003/11-catalog-favorites.jpg",
       "state": "favorite saved",
       "page": "/pages/menu.html",
       "feature": "favorites",
@@ -290,13 +290,13 @@
       "reviewVerdict": "pass",
       "issues": [],
       "recommendations": [],
-      "sha256": "adb716eddbfce767b154193f0c3d58d89936d05789eaaf4aaf30390b8b33f2eb",
-      "bytes": 202408
+      "sha256": "6cde13640af845c4e0888ce29e109a19f444ad36c24cfa6d4986418f44d64463",
+      "bytes": 202459
     },
     {
       "id": "detail-desktop",
       "file": "12-detail-desktop.jpg",
-      "relativePath": "screenshots/run-002/12-detail-desktop.jpg",
+      "relativePath": "screenshots/run-003/12-detail-desktop.jpg",
       "state": "desktop",
       "page": "/pages/menu/hojicha-roast.html",
       "feature": "item detail",
@@ -310,13 +310,13 @@
       "reviewVerdict": "pass",
       "issues": [],
       "recommendations": [],
-      "sha256": "416f3c6db823a97f2e618d1f4d5f7ead7e9687d409e88201783bf011839ea522",
-      "bytes": 182998
+      "sha256": "163c6ec66197fb13458e9e2d93737b8d21910193118371a21a01dc91bf4932ea",
+      "bytes": 183083
     },
     {
       "id": "detail-mobile",
       "file": "13-detail-mobile.jpg",
-      "relativePath": "screenshots/run-002/13-detail-mobile.jpg",
+      "relativePath": "screenshots/run-003/13-detail-mobile.jpg",
       "state": "mobile",
       "page": "/pages/menu/hojicha-roast.html",
       "feature": "item detail",
@@ -330,13 +330,13 @@
       "reviewVerdict": "pass",
       "issues": [],
       "recommendations": [],
-      "sha256": "9487fc3e22b909e1f0b7c723e9493a603e854ac6502e23768e18587a4fee6d77",
-      "bytes": 144768
+      "sha256": "14a1a9fce3f2825a0d71f0b64a193e17f44f0a8c6e5d37e869b65dce2a89c129",
+      "bytes": 131560
     },
     {
       "id": "journal-index",
       "file": "14-journal-index.jpg",
-      "relativePath": "screenshots/run-002/14-journal-index.jpg",
+      "relativePath": "screenshots/run-003/14-journal-index.jpg",
       "state": "desktop",
       "page": "/pages/journal.html",
       "feature": "journal index",
@@ -350,13 +350,13 @@
       "reviewVerdict": "pass",
       "issues": [],
       "recommendations": [],
-      "sha256": "994905f3d9c1db722a3d27d138ac60bfff9e8add3134d46e93b244f1581b1dd5",
-      "bytes": 155678
+      "sha256": "a403c57d4283f19d5181d5612b19ad47d300f2f7578fee97dbe232229ea0491f",
+      "bytes": 155731
     },
     {
       "id": "journal-post",
       "file": "15-journal-post.jpg",
-      "relativePath": "screenshots/run-002/15-journal-post.jpg",
+      "relativePath": "screenshots/run-003/15-journal-post.jpg",
       "state": "desktop",
       "page": "/pages/journal/why-we-roast-hojicha.html",
       "feature": "journal article",
@@ -370,13 +370,13 @@
       "reviewVerdict": "pass",
       "issues": [],
       "recommendations": [],
-      "sha256": "9564f5f227b9b744989b9b87c66ac115b1f6c3e0bc28c9289a6443a70d5809dc",
-      "bytes": 114812
+      "sha256": "9a5a8caa542dd0e08a80f790f559b7e8c18bb97b48ce1f6da5cc3513db59d67b",
+      "bytes": 114859
     },
     {
       "id": "brewing-desktop",
       "file": "16-brewing-desktop.jpg",
-      "relativePath": "screenshots/run-002/16-brewing-desktop.jpg",
+      "relativePath": "screenshots/run-003/16-brewing-desktop.jpg",
       "state": "desktop",
       "page": "/pages/brewing.html",
       "feature": "brewing",
@@ -390,13 +390,13 @@
       "reviewVerdict": "pass",
       "issues": [],
       "recommendations": [],
-      "sha256": "aea19fbd9294678826ee518efd3b958b0cc619499b5b41df67ea0c288c52d77c",
-      "bytes": 113836
+      "sha256": "04066b90101562483625b344c39eb333dc92dcfa8d86be795d2ac1148b760108",
+      "bytes": 113829
     },
     {
       "id": "visit-desktop",
       "file": "17-visit-desktop.jpg",
-      "relativePath": "screenshots/run-002/17-visit-desktop.jpg",
+      "relativePath": "screenshots/run-003/17-visit-desktop.jpg",
       "state": "desktop",
       "page": "/pages/visit.html",
       "feature": "visit",
@@ -410,20 +410,20 @@
       "reviewVerdict": "pass",
       "issues": [],
       "recommendations": [],
-      "sha256": "c6bd03bb63f2c6476d5f31da2916b50efcb761665ce40876fef3f59abb8c0abb",
-      "bytes": 122080
+      "sha256": "571b036fca4feeddd0c1171d9e9d9aaaff3d9c3a4c13cef6110cee994ece2050",
+      "bytes": 122336
     }
   ],
   "latest": {
-    "runId": "run-002",
-    "revision": 2,
+    "runId": "run-003",
+    "revision": 3,
     "status": "verified",
     "packageScore": 100,
     "score": 100,
-    "runAt": "2026-12-16T11:46:59.684545Z",
-    "markdownSha256": "f894ed8a65cc3f664c100b52d0041457532f19d25300685c5e6720e7d056c418",
-    "pdfSha256": "0b70c5bf5d642e2ac10059ddb3fec8df09c59b0e0aede33ff04dff64a87c1e40",
-    "seal": "9ea3361022e0d4b95c09e0237fa8f5287d862d888d4af2f1a2ccfa0a080f8372"
+    "runAt": "2026-12-17T00:51:38.191046Z",
+    "markdownSha256": "53d890c7cd38ee6a1bedac2fdb458a40e939c8dd0ccb73ea521fd9328f2cfe6c",
+    "pdfSha256": "eb4f3ffcc2a894736189e9444a9132ce5b7fb594a7c36b2d9f43dc769956d20b",
+    "seal": "d65b930f5331f403584809bf558e894fafab982da5ccc6b0cbaba7870986dd0e"
   },
   "summary": {
     "total": 17,
@@ -450,11 +450,19 @@
       "runId": "run-002",
       "date": "2026-12-16T11:46:59.684545Z",
       "summary": "Revision 2 replaces the shared template with a bespoke original design and recaptures 17 reviewed screenshots."
+    },
+    {
+      "revision": 3,
+      "status": "verified",
+      "score": 100,
+      "runId": "run-003",
+      "date": "2026-12-17T00:51:38.191046Z",
+      "summary": "Revision 3 fixes reported layout defects and recaptures 17 reviewed screenshots."
     }
   ],
   "seal": {
     "algorithm": "sha256",
-    "digest": "9ea3361022e0d4b95c09e0237fa8f5287d862d888d4af2f1a2ccfa0a080f8372",
+    "digest": "d65b930f5331f403584809bf558e894fafab982da5ccc6b0cbaba7870986dd0e",
     "covers": "scope, run, revision, status, package score, screenshot hashes and scores"
   }
 }

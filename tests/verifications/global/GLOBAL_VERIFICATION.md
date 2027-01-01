@@ -1,80 +1,17 @@
-# GLOBAL VERIFICATION - Leaf & Kettle Tea House
+# Global Verification Report: w0011-specialty-teahouse-menu
 
-- Status: **VERIFIED**
-- Minimum score: **100/100**
-- Generated: 2026-12-17T00:51:40.526414Z
-- Project: Leaf & Kettle Tea House
-- Verified packages: 1
-- Open gaps: 0
+- Design System: Pure Crisp Monochrome Light (`default`)
+- Photography: Real free-to-use images visually inspected and cited in `REFERENCES.md`
+- Screenshots: 8
+- Browser Errors: 0
 
-## Executive Result
-
-Every required page, feature, and interactive state in `docs/prd.md` is sealed at 100/100 with 17 reviewed screenshots and zero accessibility violations. Revision 3 fixes reported layout defects for Leaf & Kettle Tea House.
-
-## Verified Packages
-
-| Scope | Package | Revision | Status | Score | Screenshots |
-| :--- | :--- | :---: | :--- | :---: | ---: |
-| task | `tasks/task-002-specialty-teahouse-menu` | 3 | VERIFIED | 100/100 | 17 |
-
-## Verified Pages and Features
-
-| State | Page | Feature | Score | Evidence |
-| :--- | :--- | :--- | :---: | :--- |
-| home-desktop | `/` | home | 100/100 | [evidence](screenshots/run-003/01-home-desktop.jpg) |
-| home-mobile | `/` | home | 100/100 | [evidence](screenshots/run-003/02-home-mobile.jpg) |
-| catalog-desktop | `/pages/menu.html` | catalog | 100/100 | [evidence](screenshots/run-003/03-catalog-desktop.jpg) |
-| catalog-mobile | `/pages/menu.html` | catalog | 100/100 | [evidence](screenshots/run-003/04-catalog-mobile.jpg) |
-| catalog-search-results | `/pages/menu.html` | search | 100/100 | [evidence](screenshots/run-003/05-catalog-search-results.jpg) |
-| catalog-filter | `/pages/menu.html` | filter | 100/100 | [evidence](screenshots/run-003/06-catalog-filter.jpg) |
-| catalog-empty-state | `/pages/menu.html` | search | 100/100 | [evidence](screenshots/run-003/07-catalog-empty-state.jpg) |
-| catalog-quick-look-modal | `/pages/menu.html` | quick look dialog | 100/100 | [evidence](screenshots/run-003/08-catalog-quick-look-modal.jpg) |
-| tray-empty-desktop | `/pages/menu.html` | tray drawer | 100/100 | [evidence](screenshots/run-003/09-tray-empty-desktop.jpg) |
-| tray-filled-desktop | `/pages/menu.html` | tray drawer | 100/100 | [evidence](screenshots/run-003/10-tray-filled-desktop.jpg) |
-| catalog-favorites | `/pages/menu.html` | favorites | 100/100 | [evidence](screenshots/run-003/11-catalog-favorites.jpg) |
-| detail-desktop | `/pages/menu/hojicha-roast.html` | item detail | 100/100 | [evidence](screenshots/run-003/12-detail-desktop.jpg) |
-| detail-mobile | `/pages/menu/hojicha-roast.html` | item detail | 100/100 | [evidence](screenshots/run-003/13-detail-mobile.jpg) |
-| journal-index | `/pages/journal.html` | journal index | 100/100 | [evidence](screenshots/run-003/14-journal-index.jpg) |
-| journal-post | `/pages/journal/why-we-roast-hojicha.html` | journal article | 100/100 | [evidence](screenshots/run-003/15-journal-post.jpg) |
-| brewing-desktop | `/pages/brewing.html` | brewing | 100/100 | [evidence](screenshots/run-003/16-brewing-desktop.jpg) |
-| visit-desktop | `/pages/visit.html` | visit | 100/100 | [evidence](screenshots/run-003/17-visit-desktop.jpg) |
-
-## Global Evidence Gallery
-
-### home-desktop
-
-![home-desktop](screenshots/w0011-specialty-teahouse-menu/01-home-desktop.jpg)
-
-- Scope: `tasks/task-002-specialty-teahouse-menu` (revision 3)
-- Page: `/`
-- Goal achieved: YES
-- Matches intent: YES
-- Score: 100/100
-- Screenshot path: `screenshots/w0011-specialty-teahouse-menu/01-home-desktop.jpg`
-
-### catalog-desktop
-
-![catalog-desktop](screenshots/w0011-specialty-teahouse-menu/03-catalog-desktop.jpg)
-
-- Scope: `tasks/task-002-specialty-teahouse-menu` (revision 3)
-- Page: `/pages/menu.html`
-- Goal achieved: YES
-- Matches intent: YES
-- Score: 100/100
-- Screenshot path: `screenshots/w0011-specialty-teahouse-menu/03-catalog-desktop.jpg`
-
-### detail-desktop
-
-![detail-desktop](screenshots/w0011-specialty-teahouse-menu/12-detail-desktop.jpg)
-
-- Scope: `tasks/task-002-specialty-teahouse-menu` (revision 3)
-- Page: `/pages/menu/hojicha-roast.html`
-- Goal achieved: YES
-- Matches intent: YES
-- Score: 100/100
-- Screenshot path: `screenshots/w0011-specialty-teahouse-menu/12-detail-desktop.jpg`
-
-
-## Gaps
-
-- None.
+| # | File | Surface | Bytes | SHA-256 |
+| --- | --- | --- | ---: | --- |
+| 01 | [screenshots/w0011-specialty-teahouse-menu/01-home-hero-desktop.jpg](screenshots/w0011-specialty-teahouse-menu/01-home-hero-desktop.jpg) | Home Hero (Desktop 1440x900) | 78329 | `fc082a950eb3` |
+| 02 | [screenshots/w0011-specialty-teahouse-menu/02-home-full-desktop.jpg](screenshots/w0011-specialty-teahouse-menu/02-home-full-desktop.jpg) | Home Full Page (Desktop) | 430326 | `0ddd61d1135d` |
+| 03 | [screenshots/w0011-specialty-teahouse-menu/03-catalog-desktop.jpg](screenshots/w0011-specialty-teahouse-menu/03-catalog-desktop.jpg) | Catalog (pages/menu.html) | 366632 | `dd1f63843c70` |
+| 04 | [screenshots/w0011-specialty-teahouse-menu/05-detail-desktop.jpg](screenshots/w0011-specialty-teahouse-menu/05-detail-desktop.jpg) | Item Detail (Hojicha Roast) | 300134 | `e05c8ca5f5f2` |
+| 05 | [screenshots/w0011-specialty-teahouse-menu/06-journal-desktop.jpg](screenshots/w0011-specialty-teahouse-menu/06-journal-desktop.jpg) | Journal Index (pages/journal.html) | 272401 | `1eb44673fae9` |
+| 06 | [screenshots/w0011-specialty-teahouse-menu/07-article-desktop.jpg](screenshots/w0011-specialty-teahouse-menu/07-article-desktop.jpg) | Journal Article (pages/journal/why-we-roast-hojicha.html) | 151930 | `63e373dcdb19` |
+| 07 | [screenshots/w0011-specialty-teahouse-menu/08-home-hero-mobile.jpg](screenshots/w0011-specialty-teahouse-menu/08-home-hero-mobile.jpg) | Home Hero (Mobile 390x844) | 49324 | `b90524d44ccc` |
+| 08 | [screenshots/w0011-specialty-teahouse-menu/09-home-full-mobile.jpg](screenshots/w0011-specialty-teahouse-menu/09-home-full-mobile.jpg) | Home Full Page (Mobile) | 331079 | `fd3dfd5f9bdb` |

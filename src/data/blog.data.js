@@ -15,7 +15,7 @@
       "Small batches let us adjust for the moisture in each harvest. If the leaves are drier, the roast finishes a little sooner."
     ],
     "related": "hojicha-roast",
-    "image": "assets/images/items/hojicha-roast.png"
+    "image": "assets/images/items/hojicha-roast.jpg"
   },
   {
     "slug": "brewing-green-tea-gently",
@@ -30,7 +30,7 @@
       "Use fewer leaves than you think and steep for forty-five to sixty seconds. The second infusion is often sweeter than the first."
     ],
     "related": "sencha-morning",
-    "image": "assets/images/items/sencha-morning.png"
+    "image": "assets/images/items/sencha-morning.jpg"
   },
   {
     "slug": "a-flight-at-the-bar",
@@ -45,7 +45,7 @@
       "Tell us what you usually drink and we will pick the set. Flights take about twenty minutes at a relaxed pace."
     ],
     "related": "oolong-mountain",
-    "image": "assets/images/items/oolong-mountain.png"
+    "image": "assets/images/items/oolong-mountain.jpg"
   },
   {
     "slug": "storing-tea-at-home",
@@ -60,7 +60,7 @@
       "Take out what you need and close the tin right away. Warm steam from a kettle should not drift into the open leaves."
     ],
     "related": "white-peony",
-    "image": "assets/images/items/white-peony.png"
+    "image": "assets/images/items/white-peony.jpg"
   }
 ];
 })(window.LeafKettleApp = window.LeafKettleApp || {});

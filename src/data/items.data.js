@@ -19,8 +19,8 @@
       "Autumn",
       "3 g / 200 ml at 85 C"
     ],
-    "tint": "#efe3d6",
-    "image": "assets/images/items/hojicha-roast.png",
+    "tint": "#f4f4f5",
+    "image": "assets/images/items/hojicha-roast.jpg",
     "facts": [
       [
         "Type",
@@ -76,8 +76,8 @@
       "Spring",
       "3 g / 200 ml at 80 C"
     ],
-    "tint": "#f2eee2",
-    "image": "assets/images/items/white-peony.png",
+    "tint": "#f4f4f5",
+    "image": "assets/images/items/white-peony.jpg",
     "facts": [
       [
         "Type",
@@ -133,8 +133,8 @@
       "Spring",
       "3 g / 200 ml at 95 C"
     ],
-    "tint": "#f0e4d5",
-    "image": "assets/images/items/yunnan-gold.png",
+    "tint": "#f4f4f5",
+    "image": "assets/images/items/yunnan-gold.jpg",
     "facts": [
       [
         "Type",
@@ -190,8 +190,8 @@
       "Spring",
       "3 g / 200 ml at 75 C"
     ],
-    "tint": "#e7efe0",
-    "image": "assets/images/items/sencha-morning.png",
+    "tint": "#f4f4f5",
+    "image": "assets/images/items/sencha-morning.jpg",
     "facts": [
       [
         "Type",
@@ -247,8 +247,8 @@
       "Winter",
       "5 g / 200 ml at 90 C"
     ],
-    "tint": "#eef0e0",
-    "image": "assets/images/items/oolong-mountain.png",
+    "tint": "#f4f4f5",
+    "image": "assets/images/items/oolong-mountain.jpg",
     "facts": [
       [
         "Type",
@@ -304,8 +304,8 @@
       "Summer",
       "3 g / 200 ml at 80 C"
     ],
-    "tint": "#f1f2e3",
-    "image": "assets/images/items/jasmine-cloud.png",
+    "tint": "#f4f4f5",
+    "image": "assets/images/items/jasmine-cloud.jpg",
     "facts": [
       [
         "Type",
@@ -361,8 +361,8 @@
       "Aged 8 years",
       "5 g / 200 ml at 95 C"
     ],
-    "tint": "#e9dfd6",
-    "image": "assets/images/items/aged-puer.png",
+    "tint": "#f4f4f5",
+    "image": "assets/images/items/aged-puer.jpg",
     "facts": [
       [
         "Type",
@@ -418,8 +418,8 @@
       "Cured",
       "4 g / 250 ml at 100 C"
     ],
-    "tint": "#f1e3da",
-    "image": "assets/images/items/rooibos-spice.png",
+    "tint": "#f4f4f5",
+    "image": "assets/images/items/rooibos-spice.jpg",
     "facts": [
       [
         "Type",

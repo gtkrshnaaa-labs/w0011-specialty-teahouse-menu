@@ -1,26 +1,64 @@
 {
-  "schema": "verification-global-manifest/v2",
-  "status": "verified",
-  "score": 100,
-  "updated_at": "2026-12-17T00:51:40.526414Z",
-  "project": "Leaf & Kettle Tea House",
-  "packages": [
+  "project": "w0011-specialty-teahouse-menu",
+  "designSystem": "default-monochrome-light",
+  "generatedAt": "2027-01-01T09:00:36.401Z",
+  "screenshots": [
     {
-      "id": "task-002-specialty-teahouse-menu",
-      "path": "tasks/task-002-specialty-teahouse-menu",
-      "revision": 3,
-      "score": 100,
-      "evidence": "17/17",
-      "seal": "d65b930f5331f403584809bf558e894fafab982da5ccc6b0cbaba7870986dd0e"
+      "id": "01",
+      "file": "screenshots/w0011-specialty-teahouse-menu/01-home-hero-desktop.jpg",
+      "label": "Home Hero (Desktop 1440x900)",
+      "bytes": 78329,
+      "sha256": "fc082a950eb34bb67eeb8c1522d10bf202c9640c6b32799f678353d9d7321839"
+    },
+    {
+      "id": "02",
+      "file": "screenshots/w0011-specialty-teahouse-menu/02-home-full-desktop.jpg",
+      "label": "Home Full Page (Desktop)",
+      "bytes": 430326,
+      "sha256": "0ddd61d1135d65f93e5d8d659ac750f845cb7deab17a7d801b3e0a2b479e4553"
+    },
+    {
+      "id": "03",
+      "file": "screenshots/w0011-specialty-teahouse-menu/03-catalog-desktop.jpg",
+      "label": "Catalog (pages/menu.html)",
+      "bytes": 366632,
+      "sha256": "dd1f63843c70ec34782c75ef53e3d39d8cabd904cc32e3e4181f59cd13334d33"
+    },
+    {
+      "id": "04",
+      "file": "screenshots/w0011-specialty-teahouse-menu/05-detail-desktop.jpg",
+      "label": "Item Detail (Hojicha Roast)",
+      "bytes": 300134,
+      "sha256": "e05c8ca5f5f2d078c88dc0ae15a4edd1eb34cf6df5e9c99d59135e1a95a37b0b"
+    },
+    {
+      "id": "05",
+      "file": "screenshots/w0011-specialty-teahouse-menu/06-journal-desktop.jpg",
+      "label": "Journal Index (pages/journal.html)",
+      "bytes": 272401,
+      "sha256": "1eb44673fae973f56e00d87a9b918d92c505cb2548b031fd1f94a35fcd3fa1ac"
+    },
+    {
+      "id": "06",
+      "file": "screenshots/w0011-specialty-teahouse-menu/07-article-desktop.jpg",
+      "label": "Journal Article (pages/journal/why-we-roast-hojicha.html)",
+      "bytes": 151930,
+      "sha256": "63e373dcdb194b9aa75751a0ec085f0963c4323e5e4c9ca1572cc177c09b7445"
+    },
+    {
+      "id": "07",
+      "file": "screenshots/w0011-specialty-teahouse-menu/08-home-hero-mobile.jpg",
+      "label": "Home Hero (Mobile 390x844)",
+      "bytes": 49324,
+      "sha256": "b90524d44ccc528ea0f65875d96221e2b1d70f9d3e2ed107479b52a9fa633d64"
+    },
+    {
+      "id": "08",
+      "file": "screenshots/w0011-specialty-teahouse-menu/09-home-full-mobile.jpg",
+      "label": "Home Full Page (Mobile)",
+      "bytes": 331079,
+      "sha256": "fd3dfd5f9bdbb02c5038f35336f7678bbd0397ce498dd57305ad929d96bcae64"
     }
   ],
-  "totals": {
-    "sealed_packages": 1,
-    "packages_at_100": 1,
-    "evidence_passed": 17,
-    "tests_passed": 11,
-    "tests_total": 11,
-    "accessibility_violations": 0
-  },
-  "seal": "12e9b4f13fcbfe9690424cad4cf6a955db5ad4b002c17164998e6da462b46735"
+  "browserErrors": []
 }
